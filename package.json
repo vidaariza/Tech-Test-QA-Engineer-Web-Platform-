@@ -7,5 +7,10 @@
     "start": "node --no-warnings server.js",
     "reset": "node --no-warnings server.js --reset"
   },
-  "engines": { "node": ">=22.13" }
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
 }
