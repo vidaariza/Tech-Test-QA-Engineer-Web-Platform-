@@ -284,7 +284,7 @@
    - Body (JSON): {}
 4. Check the response.
 
-**Expected:** The request is rejected with a (404 "Not found").
+**Expected:** The request is rejected with a (400).
 
 **Actual:** The API returns 500 Internal Server Error. The response contains "Cannot read properties of undefined (reading 'trim')" and a stack trace with the server's file paths.
 
